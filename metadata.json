@@ -1,0 +1,6 @@
+{
+  "name": "CPA CLICK BD",
+  "description": "Modern full-stack CPA Network platform featuring a dark-themed Super Admin dashboard, conversion tracking, real-time analytics, user registration workflow, and payment system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
